@@ -1,8 +1,3 @@
-# 概要
-
-作者：武汉大学 廖杨旭
-Github地址：[liaosunny123 (EpicMo) (github.com)](https://github.com/liaosunny123)
-
 # 设计方案
 ## 前置
 
